@@ -1,0 +1,11 @@
+Mobile Repair Pro — APK বানানোর নির্দেশনা (Android ফোন দিয়েই)
+
+১) GitHub-এ একটি account খুলুন বা sign in করুন: https://github.com
+২) + চিহ্ন থেকে New repository নির্বাচন করুন। নাম দিন MobileRepairPro এবং Public/Private যেকোনোটি রাখুন।
+৩) Add file > Upload files দিয়ে এই ZIP-এর ভেতরের MobileRepairPro ফোল্ডারের সব ফাইল ও .github ফোল্ডারসহ repository-তে upload করুন। ZIP ফাইলটি নিজে upload করবেন না; ZIP extract করে ভেতরের ফাইলগুলো upload করতে হবে।
+৪) Commit changes চাপুন।
+৫) Repository-র Actions tab খুলুন। “Build Mobile Repair Pro APK” workflow নির্বাচন করে Run workflow চাপুন।
+৬) Build শেষ হলে সবুজ Success দেখাবে। ওই run-এর নিচে Artifacts থেকে Mobile-Repair-Pro-APK ডাউনলোড করুন।
+৭) ZIP artifact extract করে app-debug.apk ফাইলটি খুলুন। Android চাইলে Settings থেকে এই browser/file manager-এর “Install unknown apps” অনুমতি দিন, তারপর Install চাপুন।
+
+নোট: APK-টি debug build; এটি ব্যক্তিগত পরীক্ষা/ইনস্টলের জন্য। Schematic/boardview ডেটাবেস এখনো যুক্ত করা হয়নি; অ্যাপের গাইড/টুলস প্রাথমিক সংস্করণ।
